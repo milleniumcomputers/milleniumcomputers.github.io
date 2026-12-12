@@ -18,7 +18,6 @@ Phone numbers, email, address, GSTIN and the IndiaMART link are filled in from t
 
 | Assumed | Where to change it (VS Code: Ctrl+Shift+H, replace across all files) |
 |---|---|
-| WhatsApp is on **9940148030** | Replace `wa.me/919940148030` with the right number |
 | Hours are **Mon–Sat, 10:00 AM – 8:00 PM** | Replace `Mon–Sat, 10:00 AM – 8:00 PM` and `Mo-Sa 10:00-20:00` |
 | Domain is **milleniumcomputers.in** | Replace `milleniumcomputers.in` in all files, including `CNAME` |
 
