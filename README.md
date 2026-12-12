@@ -7,7 +7,6 @@ A one-page static site for GitHub Pages. You don't need a build step or a framew
 | File | What it does |
 |---|---|
 | `index.html` | The landing page. CSS and JS are inside the file |
-| `CNAME` | Tells GitHub Pages your custom domain |
 | `robots.txt`, `sitemap.xml` | Help Google and Bing find the page |
 | `llms.txt` | Plain-text summary of the shop that AI assistants can read |
 | `favicon.svg` | Browser tab icon |
@@ -25,7 +24,11 @@ Phone numbers, email, address, GSTIN and the IndiaMART link are filled in from t
 
 **Spelling:** GST, IndiaMART, the visiting card and the Gmail all say "Millenium" (one n). Google Business Profile says "Millennium". The site lists both spellings in its structured data so search engines connect them. Changing the Business Profile name to "Millenium Computers" is the cleaner long-term fix (a name edit may send the profile for review).
 
-## 2. Put it on GitHub
+**Live now at:** https://simplycomplicated.github.io/millenium-computers-website/ (repo `SimplyComplicated/millenium-computers-website`, Pages deploys from `main` / root).
+
+**The `CNAME` file is deliberately missing.** Add it back (one line: `milleniumcomputers.in`) only after the domain is bought and the DNS records below are in place. With it present and no working domain, GitHub sends visitors to a domain that doesn't resolve.
+
+## 2. Put it on GitHub (already done)
 
 1. Sign in at github.com and click **New repository**. Name it something like `millenium-website`, set it to **Public** and create it.
 2. Click **uploading an existing file**, drag in every file from this folder, then click **Commit changes**.
